@@ -1,2 +1,2 @@
-// I suggest referencing the videos at
-// https://gamemaker.io/en/tutorials/how-to-make-an-rpg
+movement_speed = 2;
+collision_tilemap = layer_tilemap_get_id("Tiles_Col");
