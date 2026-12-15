@@ -4,8 +4,8 @@ if (instance_exists(obj_playerspace)){
 	var camh = camera_get_view_height(cam);
 	var targetx = obj_playerspace.x - (camw * .5);
 	var targety = obj_playerspace.y - (camh * .5);
-	var targetx = clamp(targetx, 0, room_width - camw);
-	var targety = clamp(targety, 0, room_height - camh);
+	targetx = clamp(targetx, 0, room_width - camw);
+	targety = clamp(targety, 0, room_height - camh);
 	var curx = camera_get_view_x(cam);
 	var cury = camera_get_view_y(cam);
 	if(snapcamera = true){

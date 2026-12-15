@@ -1,6 +1,3 @@
-//collision_tilemap = layer_tilemap_get_id("Tiles_Col");
-//tile_width = tilemap_get_width(collision_tilemap);
-//tile_height = tilemap_get_height(collision_tilemap);
 phy_linear_velocity_x=0;
 phy_linear_velocity_y=0;
 phy_angular_velocity=0;

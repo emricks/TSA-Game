@@ -1,7 +1,5 @@
 var vert = keyboard_check(ord("S")) - keyboard_check(ord("W"));
 var horiz = keyboard_check(ord("D")) - keyboard_check(ord("A"));
-var tilex = 32*round(self.x/32);
-var tiley = 32*round(self.y/32);
 move_and_collide(horiz*movement_speed, vert*movement_speed, [collision_tilemap], undefined, undefined, undefined, movement_speed, movement_speed)
 
 if (horiz > 0) {sprite_index = spr_player_right; dir = 1;xcheck=8;ycheck=0;}

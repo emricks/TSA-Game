@@ -1,6 +1,3 @@
-
-//move_and_collide(horiz*movement_speed, vert*movement_speed, 0, undefined, undefined, undefined, movement_speed, movement_speed)
-
 if keyboard_check(ord("W"))
 {
        phy_linear_velocity_x+=dcos(phy_rotation)*movement_speed;
